@@ -1,4 +1,4 @@
-# Introducción
+## Introducción
 En esta práctica he aprendido el uso de Github a traves de VSCode. 
 Desde ella, he subido, modificado y eliminado diferentes archivos.
 
