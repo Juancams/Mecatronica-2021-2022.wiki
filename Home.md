@@ -1,4 +1,4 @@
-# Mecatronica-2021-2022
+## Mecatronica-2021-2022
 Buenas! Soy Juan Carlos Manzanares, estudiante de Ingenieria en Robotica Software, y en esta wiki ire colgando las prácticas que vaya realizando durante la asignatura de Mecatronica. A su vez, utilizaré esta wiki como bitácora de mis avances en el [proyecto final](https://github.com/Juancams/Mecatronica-Proyecto).
 
 ## Contenidos
