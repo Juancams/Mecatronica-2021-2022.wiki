@@ -17,17 +17,22 @@ Para este primer reto, se nos pide realizar la cabeza de un robot lo mas parecid
 Desde este [link](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_1.svg) puedes acceder al svg.
 
 # Reto 2: Dibujo de un eslabón con guías y ajustes a elementos
-Para este reto, se nos pide dibujar un estabón utilizando las guias y ajustandolas a los puntos. Las medidas pueden variar pero la geometría debe ser igual. Para ello, realizaré un rectangulo y dos circulos para hacer el contorno y en el centro de esos dos circulos colocaré otros dos mas pequeños. 
+Para este reto, se nos pide dibujar un estabón utilizando las guias y ajustandolas a los puntos. Las medidas pueden variar pero la geometría debe ser igual. Para ello, realizaré un rectangulo y dos circulos para hacer el contorno y en el centro de esos dos circulos colocaré otros dos mas pequeños. El resultado final es el siguiente:
 
 ![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_2.png?raw=true)
 
-En este [link](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_2.svg) puedes acceder al svg.
+Desde este [link](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_2.svg) puedes acceder al svg.
 
 # Reto 3: Eslabón con medidas
-En este reto se nos pide diseñar un eslabón muy parecido al que hemos tenido que realizar en el reto 2, pero en este caso hay que hacerlo con las medidas exactas que se nos proporcionan.
+En este reto se nos pide diseñar un eslabón muy parecido al que hemos tenido que realizar en el reto 2, pero en este caso hay que hacerlo con las medidas exactas que se nos proporcionan. El resultado final es el siguiente:
+
+![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_3.png?raw=true)
+
+Desde este [link](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_3.svg) puedes acceder al svg.
 
 # Reto 4: Cadena cinemática
-Para este reto se nos pide hacer una cadena cinemática haciendo uso del eslabón diseñado en el reto 3.
+Para este reto se nos pide hacer una cadena cinemática haciendo uso del eslabón diseñado en el reto 3. El resultado final es el siguiente:
+
 
 # Reto 5: Calcando a Pepper
-En este último reto se nos pide dibujar al robot pepper utilizando la tecnica de calcado.
+En este último reto se nos pide dibujar al robot pepper utilizando la tecnica de calcado. El resultado final es el siguiente:
