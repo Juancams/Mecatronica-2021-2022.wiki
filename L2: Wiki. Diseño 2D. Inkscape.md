@@ -4,16 +4,24 @@ En esta práctica aprendo el uso de wikis (para poder realizar esta práctica) y
 # Retos
 - [x] Uso de wiki
 - [X] [Reto 1](#reto-1-cabeza-de-un-robot)
-- [ ] Reto 2
-- [ ] Reto 3
-- [ ] Reto 4
-- [ ] Reto 5
+- [ ] [Reto 2](#reto-2-dibujo-de-un-eslabón-utilizando-guías-y-ajustes-a-elementos)
+- [ ] [Reto 3](#reto-3-eslabón-con-medidas)
+- [ ] [Reto 4](#reto-4-cadena-cinemática)
+- [ ] [Reto 5](#reto-5-calcando-a-pepper)
 
 # Reto 1: Cabeza de un robot
 Para este primer reto, se nos pide realizar la cabeza de un robot lo mas parecida posible. Para ello, haré uso de las tecnicas de creación de lineas, circulos y cuadrados y de operaciones booleanas como unión. El resultado final es el siguiente:
 
 ![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_1.png?raw=true)
 
-# Reto 2
+# Reto 2: Dibujo de un eslabón utilizando guías y ajustes a elementos
 Para este reto, se nos pide dibujar un estabón utilizando las guias y ajustandolas a los puntos. Las medidas pueden variar pero la geometría debe ser igual. Para ello, realizaré un rectangulo y dos circulos para hacer el contorno y en el centro de esos dos circulos colocaré otros dos mas pequeños. 
 
+# Reto 3: Eslabón con medidas
+En este reto se nos pide diseñar un eslabón muy parecido al que hemos tenido que realizar en el reto 2, pero en este caso hay que hacerlo con las medidas exactas que se nos proporcionan.
+
+# Reto 4: Cadena cinemática
+Para este reto se nos pide hacer una cadena cinemática haciendo uso del eslabón diseñado en el reto 3.
+
+# Reto 5: Calcando a Pepper
+En este último reto se nos pide dibujar al robot pepper utilizando la tecnica de calcado.
