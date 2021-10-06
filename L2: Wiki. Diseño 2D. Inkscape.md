@@ -4,10 +4,10 @@ En esta práctica aprendo el uso de wikis (para poder realizar esta práctica) y
 # Retos
 - [x] Uso de wiki
 - [X] Reto 1
-- [] Reto 2
-- [] Reto 3
-- [] Reto 4
-- [] Reto 5
+- [ ] Reto 2
+- [ ] Reto 3
+- [ ] Reto 4
+- [ ] Reto 5
 
 # Reto 1
 Para este primer reto, se nos pide realizar la cabeza de un robot lo mas parecida posible. Para ello, haré uso de las tecnicas de creación de lineas, circulos y cuadrados y de operaciones booleanas como unión. El resultado final es el siguiente:
