@@ -3,7 +3,7 @@ En esta práctica aprendo el uso de wikis (para poder realizar esta práctica) y
 
 # Retos
 - [x] Uso de wiki
-- [X] [Reto 1](#reto-1:-cabeza-de-un-robot)
+- [X] [Reto 1](#reto-1-cabeza-de-un-robot)
 - [ ] Reto 2
 - [ ] Reto 3
 - [ ] Reto 4
