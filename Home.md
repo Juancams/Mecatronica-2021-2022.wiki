@@ -4,4 +4,5 @@ Buenas! Soy Juan Carlos Manzanares, estudiante de Ingenieria en Robotica Softwar
 ## Contenidos
 * [L1: Github y VSCode](https://github.com/Juancams/Mecatronica-2021-2022/wiki/L1:-Github-y-VSCode)
 * [L2: Wiki. Diseño 2D. Inkscape](https://github.com/Juancams/Mecatronica-2021-2022/wiki/L2:-Wiki.-Diseño-2D.-Inkscape)
+* [L3: Diseño 3D. FreeCAD](https://github.com/Juancams/Mecatronica-2021-2022/wiki/L3:-Diseño-3D.-FreeCAD)
 * [Proyecto Final](https://github.com/Juancams/Mecatronica-2021-2022/wiki/Proyecto)
