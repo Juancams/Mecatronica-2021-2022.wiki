@@ -38,3 +38,5 @@ Para este reto se nos pide hacer una cadena cinemática haciendo uso del eslabó
 En este último reto se nos pide dibujar al robot pepper utilizando la tecnica de calcado. El resultado final es el siguiente:
 
 ![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_5.png?raw=true)
+
+Desde este [link](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_5.svg) puedes acceder al svg.
