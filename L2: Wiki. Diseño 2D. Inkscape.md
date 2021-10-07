@@ -4,8 +4,8 @@ En esta práctica aprendo el uso de wikis (para poder realizar esta práctica) y
 # Retos
 - [x] Uso de wiki
 - [X] [Reto 1](#reto-1-cabeza-de-un-robot)
-- [ ] [Reto 2](#reto-2-dibujo-de-un-eslabón-con-guías-y-ajustes-a-elementos)
-- [ ] [Reto 3](#reto-3-eslabón-con-medidas)
+- [X] [Reto 2](#reto-2-dibujo-de-un-eslabón-con-guías-y-ajustes-a-elementos)
+- [X] [Reto 3](#reto-3-eslabón-con-medidas)
 - [ ] [Reto 4](#reto-4-cadena-cinemática)
 - [ ] [Reto 5](#reto-5-calcando-a-pepper)
 
@@ -36,3 +36,5 @@ Para este reto se nos pide hacer una cadena cinemática haciendo uso del eslabó
 
 # Reto 5: Calcando a Pepper
 En este último reto se nos pide dibujar al robot pepper utilizando la tecnica de calcado. El resultado final es el siguiente:
+
+![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L2/Reto_5.png?raw=true)
