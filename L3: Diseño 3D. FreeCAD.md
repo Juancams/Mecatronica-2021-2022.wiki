@@ -3,8 +3,8 @@ En esta práctica aprendo el uso del diseño 3D mediante el software FreeCad. Co
 
 # Retos
 - [x] Instalar Freecad
-- [ ] [Reto 1](#reto-1-vistas)
-- [ ] [Reto 2](#reto-2-traslaciones-y-rotaciones)
+- [X] [Reto 1](#reto-1-vistas)
+- [X] [Reto 2](#reto-2-traslaciones-y-rotaciones)
 - [ ] [Reto 3](#reto-3-piezas-de-mecano)
 - [ ] [Reto 4](#reto-4-portapendrives)
 - [ ] [Reto 5](#reto-5-castillo)
@@ -18,6 +18,9 @@ En este reto se nos pide configurar la pantalla de FreeCad para que aparezcan 3 
 ![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L3/Reto_1.png?raw=true)
 
 # Reto 2: Traslaciones y rotaciones
+Para este reto tenemos que colocar los 3 items de la forma indicada, en este caso, utilizando movimientos de translacion y rotación.
+
+![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L3/Reto_2.png?raw=true)
 
 # Reto 3: Pieza de mecano
 
