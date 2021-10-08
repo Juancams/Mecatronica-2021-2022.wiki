@@ -13,6 +13,9 @@ En esta práctica aprendo el uso del diseño 3D mediante el software FreeCad. Co
 - [ ] [Reto 8](#reto-8-pieza-retro-marcianito-del-space-invaders)
 
 # Reto 1: Vistas
+En este reto se nos pide configurar la pantalla de FreeCad para que aparezcan 3 vistas: Top, Front y Axonometrica.
+
+![](https://github.com/Juancams/Mecatronica-2021-2022/blob/main/L3/Reto_1.png?raw=true)
 
 # Reto 2: Traslaciones y rotaciones
 
